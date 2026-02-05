@@ -61,6 +61,7 @@ A API estará disponível em `http://localhost:8000`. A documentação interativ
 
 ## 🧪 Testes
 Para garantir a qualidade do código, utilizamos testes automatizados:
+     
      ```bash
      docker-compose exec backend python manage.py test
 
