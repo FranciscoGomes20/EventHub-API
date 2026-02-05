@@ -47,7 +47,7 @@ O projeto segue uma estrutura organizada para facilitar a escalabilidade:
 
 3. **Suba os containers:**
     ```bash
-    docker-compose up --build
+    docker-compose up --build -d
 
 4. **Execute as migrações:**
     ```bash
